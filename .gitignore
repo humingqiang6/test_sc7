@@ -1,29 +1,26 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.out
-*.exe
-*.dll
-*.so
-*.a
+*.pyc
+__pycache__/
+*.o
 *.obj
 
 # Dependencies
-.nimble/
-nimcache/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
