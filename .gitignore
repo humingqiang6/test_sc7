@@ -1,40 +1,10 @@
-```fsharp
-# Bytecode and compiled files
-*.fsi
-*.fsx~
-*.fs~
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-
-# Build output
-bin/
-obj/
-out/
-
-# Dependencies
-packages/
-paket-files/
-
-# Editor files
-.vs/
-*.userprefs
-*~
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
+```
+# Environment and config files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
+# Random/temporary files
+.random_name
+*.ini
 ```
