@@ -1,13 +1,4 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# JSON temp files
-*.json.tmp
-tmp.*.json
-
-# Random temp files
-tmp.*
-*.tmp
+# Compiled and build artifacts
+*.cr
 ```
