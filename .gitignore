@@ -1,1 +1,47 @@
-.nr5sF4lD4X.ini
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# Haskell related
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+*.p_o
+*.p_hi
+
+# Build artifacts
+dist/
+dist-newstyle/
+cabal-dev/
+.cabal-sandbox/
+*.prof
+*.vix
+*.tix
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
