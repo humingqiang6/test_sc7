@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'Wv00oS63YH.swift' is a source code file that should be tracked in version control.
+Nothing should be ignored since the added files are all Python source code files (.py) which are legitimate source files that should be tracked in version control.
