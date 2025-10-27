@@ -1,12 +1,14 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
+*.ji
+
+# Dependencies
+.julia/
+julia-*/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -16,13 +18,4 @@
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
