@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added files are source code (.py) and a text file (.txt), which should not be ignored.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# JSON temp files
+*.json.tmp
+tmp.*.json
+
+# Random temp files
+tmp.*
+*.tmp
+```
