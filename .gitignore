@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are source code files (.py files) and no build artifacts, dependencies, or temporary files are present in the changes.
+Nothing needs to be added to .gitignore since only a Swift source file (Point.swift) was added, and no build artifacts, dependencies, or temporary files are present in the changes.
