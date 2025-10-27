@@ -1,1 +1,37 @@
-Nothing to output - the change list contains only a single source code file (.java) with no build artifacts, dependencies, or temporary files that need to be ignored.
+```
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+# System files
+.DS_Store
+Thumbs.db
+```
