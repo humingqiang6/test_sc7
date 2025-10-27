@@ -1,1 +1,51 @@
-Nothing should be ignored since the added file 'RmzwWXyGpq.f90' is a source code file (.f90 is a Fortran source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
+*.xlam
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build and distribution
+dist/
+build/
+target/
+*.so
+*.dll
+*.exe
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+```
