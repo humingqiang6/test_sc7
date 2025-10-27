@@ -1,5 +1,10 @@
 ```
-# Script backup files
-*backup*.sh
-*.backup*
+# Swap files
+*swap_output_*.txt
+swap_template
+
+# Temp files
+*.tmp
+*.swp
+*.swo
 ```
