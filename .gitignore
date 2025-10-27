@@ -1,1 +1,26 @@
-Nothing to output - the change list contains only a single source code file (.java) with no build artifacts, dependencies, or temporary files that need to be ignored.
+```
+# Julia installation
+julia-*/
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+```
