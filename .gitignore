@@ -1,24 +1,33 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.plc
+*.plx
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+cpan/
+lib/
+blib/
+pm_to_blib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
