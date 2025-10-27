@@ -1,1 +1,40 @@
-Nothing should be ignored since the added file 'RmzwWXyGpq.f90' is a source code file (.f90 is a Fortran source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.fsx~
+*.fs~
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+
+# Build output
+bin/
+obj/
+out/
+
+# Dependencies
+packages/
+paket-files/
+
+# Editor files
+.vs/
+*.userprefs
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+```
