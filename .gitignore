@@ -1,3 +1,16 @@
-(restart_service_1c4bbb2794983bdb.yml is a YAML configuration file, which should not be ignored)
+```
+# Compiled and build artifacts
+*.bas~
 
-(empty — output nothing)
+# Backup files
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
