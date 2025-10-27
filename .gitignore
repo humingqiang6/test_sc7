@@ -1,19 +1,14 @@
 ```
 # Compiled and build artifacts
-*.ji
-
-# Dependencies
-.julia/
-julia-*/
+*.asm
+*.o
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
