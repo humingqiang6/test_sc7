@@ -1,4 +1,8 @@
 ```
-# JSON files
-*.json
+# Process output files
+*.txt
+processes_*.txt
+
+# PowerShell files
+*.ps1
 ```
