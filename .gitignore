@@ -1,4 +1,29 @@
-```toml
-# Configuration files
-*.toml
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+
+# Dependencies
+*.f90~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated files
+numbers
+random_*.f90
 ```
