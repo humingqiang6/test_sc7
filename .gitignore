@@ -1,1 +1,49 @@
-Nothing should be ignored since the added files are source code files (.cpp and .h) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# GraphQL
+*.graphql
+*.gql
+
+# Dependencies
+node_modules/
+
+# Compiled and build artifacts
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
