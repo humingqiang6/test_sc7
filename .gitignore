@@ -1,17 +1,22 @@
 ```
-# Zig toolchain
-zig-*/
+# Compiled and build artifacts
+*.class
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Temporary files
-*.tmp
-*.log
+# Dependencies
+venv/
+.venv/
+node_modules/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -20,6 +25,20 @@ zig-*/
 # System files
 .DS_Store
 Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
