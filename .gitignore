@@ -1,32 +1,28 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
-dist/
-build/
-*.js.map
-*.min.js
+*.out
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-.env
-.env.local
-*.env.*
+# Executables
+max_finder
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Output files
+*.txt
+!*.txt  # Keep this line to preserve any .txt files that are source code
+```
 
-# Editors
-.vscode/
-.idea/
+Wait, let me reconsider. The `output_JMNL1ozl.txt` appears to be an output file, but if it's just a temporary output, we should ignore it. However, since `.txt` files could be source files, I shouldn't blanket ignore them. Let me revise:
 
-# System files
-.DS_Store
-Thumbs.db
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executable
+max_finder
+
+# Specific output file
+output_JMNL1ozl.txt
 ```
