@@ -1,40 +1,30 @@
 ```
-# API response files
-api_response_*.json
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+*.out
 
-# Python compiled files
-*.pyc
-__pycache__/
+# Erlang/OTP
+ebin/
+deps/
+_build/
+erl_crash.dump
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python cache
-.pytest_cache/
-.mypy_cache/
-
-# Build directories
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
+# State files
+state_file_*.txt
 ```
