@@ -1,1 +1,29 @@
-Nothing should be ignored since the added files are all Python source code files (.py) which are legitimate source files that should be tracked in version control.
+```
+# Elixir/Mix specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
+cover/
+.erlang.cookie
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+log/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
