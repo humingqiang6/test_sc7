@@ -1,43 +1,28 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
-*.jl.c
-*.so
-*.dylib
+*.exe
 *.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.julia/
-.julia_packages/
-.julia_environments/
-deps/
-test/
-docs/build/
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Julia-specific
-*.ji
-*.mem
-*.snoop
-*.benchmark
-Manifest.toml
-Project.toml.bak
 ```
