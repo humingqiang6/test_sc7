@@ -1,36 +1,18 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Erlang/OTP specific
-*.beam
-*.app
-*.app.src
-ebin/
-deps/
-*.plt
-.erlang.cookie
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
 # Environment
 .env
 .env.local
 *.env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Temp files matching the change
-tmp.*.erl
+# Docker
+Dockerfile_flask_app
 ```
