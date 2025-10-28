@@ -1,26 +1,44 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+```ocaml
+# Compiled files
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# Build artifacts
+_build/
+_dbuild/
+*.native
+*.byte
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor files
+.vscode/
+.idea/
 *.swp
+*.swo
+*~
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+_coverage/
+*.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
