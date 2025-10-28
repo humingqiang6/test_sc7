@@ -1,5 +1,32 @@
-(person.rb is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.vvp
+*.out
+*.bin
+*.obj
+*.o
 
-```ruby
+# Simulation and synthesis outputs
+sim/
+sim_*/
+work/
+work_*/
 
+# Testbench related
+testbench_*.v
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
