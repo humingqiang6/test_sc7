@@ -1,10 +1,1 @@
-```
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# Random/temporary files
-.random_name
-*.ini
-```
+Nothing to output - the change list contains only a single source code file (.dart) with no build artifacts, dependencies, or temporary files that need to be ignored.
