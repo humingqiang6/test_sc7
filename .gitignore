@@ -1,9 +1,15 @@
 ```
 # Compiled and build artifacts
-*.bas~
+*.ji
+*.o
+*.obj
+*.out
 
-# Backup files
-*~
+# Dependencies
+.julia/
+.julia_scratch/
+*.jl.cov
+*.jl.info
 
 # Logs and temp files
 *.log
@@ -11,6 +17,6 @@
 *.swp
 
 # Editors
-.vscode/
-.idea/
+.jl_ls/
+.pluto/
 ```
