@@ -1,88 +1,61 @@
-```
-# Julia installation
-julia-*/**
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Compressed files
-*.tar.gz
-*.gz
-*.zip
-*.tgz
-*.bz2
-*.xz
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Dependencies
+.venv/
+venv/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage reports
+.coverage
 coverage/
 htmlcov/
-.coverage
 
 # Python cache
-__pycache__/
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
 
-# Compiled files
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# Build directories
-dist/
+# Distribution / packaging
+.Python
 build/
-target/
-node_modules/
-venv/
-.venv/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Julia-specific compiled files
-*.ji
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
+# Pytest
 .pytest_cache/
 
-# Gradle
-.gradle/
+# Mypy
+.mypy_cache/
 
-# Julia package manager
-.julia/
+# VS Code
+.vscode/
 ```
