@@ -1,21 +1,27 @@
-```
-# Compiled and build artifacts
+```julia
+# Julia-specific ignores
+*.jl.c
+*.jl.o
 *.ji
-*.o
-*.obj
-*.out
+*.lock
 
-# Dependencies
-.julia/
-.julia-*/
-deps/
-dist/
+# Build artifacts
 build/
+dist/
+lib/
+deps/
 
-# Logs and temp files
-*.log
+# Package manager
+.julia/
+.JuliaFormatter.toml.bak
+
+# Temporary files
 *.tmp
+*.temp
 *.swp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -28,32 +34,7 @@ build/
 *.swp
 *.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# OS
+.DS_Store
+Thumbs.db
 ```
