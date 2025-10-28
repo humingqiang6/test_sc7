@@ -1,16 +1,50 @@
 ```
 # Compiled and build artifacts
-*.asm
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Ruby specific (for Chef recipes)
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
+
+# System files
+.DS_Store
+Thumbs.db
 ```
