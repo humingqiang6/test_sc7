@@ -1,3 +1,4 @@
-(restart_service_1c4bbb2794983bdb.yml is a YAML configuration file, which should not be ignored)
-
-(empty — output nothing)
+```
+# SQL dump files
+*.sql
+```
