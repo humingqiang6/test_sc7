@@ -1,19 +1,34 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-julia-*/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
 ```
