@@ -1,17 +1,4 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
-# Dependencies
-deps/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+# Jenkins-related
+Jenkinsfile
 ```
