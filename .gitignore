@@ -1,4 +1,3 @@
-```
-__pycache__/
-*.pyc
-```
+(customHook_4lld19dl.jsx and useCounter.jsx are JSX source files, which are source code files that should not be ignored)
+
+Nothing to output - no build artifacts, dependencies, or temporary files detected that need to be ignored.
