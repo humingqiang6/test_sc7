@@ -1,1 +1,10 @@
-Nothing to output - the change list contains only a source code file (.adb) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (specific to database config pattern)
+*config*.ini
+db_config_*.ini
+```
