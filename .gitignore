@@ -1,4 +1,10 @@
 ```
-# XML files
-*.xml
+# Shell script executables
+*.sh
+
+# Temporary files
+*.tmp
+
+# Logs
+*.log
 ```
