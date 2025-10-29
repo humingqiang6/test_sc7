@@ -1,111 +1,49 @@
 ```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
+
 # Compiled and build artifacts
 *.o
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python specific
+.venv/
+venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
 env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+venv.bak/
+env.bak
+
+# Logs and temp files
 *.log
-.DS_Store
-Thumbs.db
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-*.min.js
-*.min.css
-
-# Go specific
-*.exe
-*.dll
-*.so
-*.dylib
-*.out
-coverage.out
-go.sum
-go.mod.bak
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.gz
-target/
-.gradle/
-build/
-
-# C/C++ specific
-*.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
-*.obj
-
-# Backup files
-*~
-*.bak
 *.swp
+*.swo
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+out/
 ```
