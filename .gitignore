@@ -1,16 +1,4 @@
 ```
-# Compiled and build artifacts
-*.bas~
-
-# Backup files
-*~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Configuration files
+*.hcl
 ```
