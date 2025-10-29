@@ -1,31 +1,54 @@
 ```
-# VBA macro files
-*.vba
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup files
-*~
-*.bak
-*.backup
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.tar.gz
+*.whl
+
+# System files
 .DS_Store
 Thumbs.db
 ```
