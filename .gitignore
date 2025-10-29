@@ -1,4 +1,5 @@
 ```
-# API response files
-api_response*.json
+# Backup files
+*_backup
+backup_*.sh
 ```
