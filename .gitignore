@@ -1,10 +1,10 @@
 ```
-# Swap files
-*swap_output_*.txt
-swap_template
+# Environment and config files
+.env
+.env.local
+.env.*
+config.json
 
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Generated config files
+server-config-*.json
 ```
