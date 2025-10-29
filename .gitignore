@@ -1,4 +1,4 @@
-```xml
-# XML build artifacts
-*.xml
+```
+# JSON data files
+*.json
 ```
