@@ -1,1 +1,48 @@
-Nothing should be ignored in this case, as the added file 'ooj46d79ik.py' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Images
+*.png
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+.ENV
+.ENV*/
+.venv.bak/
+.ENV.bak/
+*.so
+*.egg-info/
+.eggs/
+.Python
+.python-version
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+.nox/
+.tox/
+```
