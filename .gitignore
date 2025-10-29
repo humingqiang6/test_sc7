@@ -1,21 +1,9 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
+*.pyc
+__pycache__/
 
-# Dependencies
-.gradle/
-build/
-dist/
-target/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -23,50 +11,12 @@ target/
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python specific (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-.Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.hg/
-.svn/
-.wafpickle-*
-.coverage.*
-.pyre/
-.pytype/
 ```
