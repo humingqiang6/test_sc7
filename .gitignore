@@ -1,1 +1,11 @@
-Nothing needs to be added to .gitignore since only a Swift source file (Point.swift) was added, and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Temporary files
+*.tmp
+temp_*
+
+# XML files that appear to be temporary/random
+*y9tmazzx0j.xml
+
+# Random/temporary text files
+temp_random_name.txt
+```
