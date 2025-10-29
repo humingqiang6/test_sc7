@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added file `user_recipe.rb` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+*.o
+*.obj
+
+# Dependencies
+.rebar3/
+_build/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OTP specific
+*.dump
+*.core
+```
