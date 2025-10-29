@@ -1,3 +1,26 @@
 ```
-# GraphQL schema files are source code - not ignoring them
+# Compiled and build artifacts
+*.nimble
+nimcache/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.nimble/
+nimbledeps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
