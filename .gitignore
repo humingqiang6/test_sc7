@@ -17,12 +17,13 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -32,22 +33,22 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
 .mypy_cache/
 .pytest_cache/
 
-# Common compressed files
+# Build directories (common for various languages)
+build/
+dist/
+target/
+.gradle/
+julia-*/
+zig*/
+
+# Compressed files
 *.zip
 *.gz
 *.tar
