@@ -1,28 +1,16 @@
-```rust
+```gitignore
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
+*.class
 target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
+# Dependencies
+.m2/
 # Environment
 .env
 .env.local
 *.env.*
+# Editors
+.vscode/
+.idea/
+# Logs
+*.log
 ```
