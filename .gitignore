@@ -1,14 +1,27 @@
 ```
-# Temporary files
-*.sh
-tmp.*.sh
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.js
+
+# Dependencies
+node_modules/
+.venv/
+venv/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
