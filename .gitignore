@@ -1,4 +1,6 @@
-```
-# SQL query files
-*.sql
+```toml
+# Configuration files that might contain sensitive data
+*.toml
+!app_config.toml
+!PuZKqrhXlO.toml
 ```
