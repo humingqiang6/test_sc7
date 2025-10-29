@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are only Swift source code files (.swift).
+Nothing to output - the change list contains only a source file (rotate-animation.css) and no build artifacts, dependencies, or temp files that need to be ignored.
