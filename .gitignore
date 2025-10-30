@@ -1,1 +1,38 @@
-Nothing to output - the added file 'user_creation_recipe.rb' is a source code file and should not be ignored.
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+python/
+venv/
+env/
+ENV/
+.venv/
+.env
+.env.local
+.env.*
+pyenv/
+.pipenv
+pipenv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
