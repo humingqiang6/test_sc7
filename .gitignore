@@ -1,10 +1,1 @@
-```
-# Swap files
-*swap_output_*.txt
-swap_template
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-```
+Nothing needs to be added to .gitignore for this change list. The file 'l2u5jc9h.jsx' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
