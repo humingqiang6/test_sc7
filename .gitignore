@@ -1,25 +1,15 @@
-```
-# Temporary files
+```gitignore
+# PowerShell/Shell script artifacts
+*.ps1~
+*.sh~
 *.tmp
-*.swp
-*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
 
 # Environment files
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-__pycache__/
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
 ```
