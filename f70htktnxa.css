@@ -1,0 +1,45 @@
+/* Rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the rotation animation to an element */
+.rotating-element {
+  animation: rotate 2s linear infinite;
+  display: inline-block;
+}
+
+/* Alternative: rotation animation with different timing */
+@keyframes slow-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.slow-rotating-element {
+  animation: slow-rotate 4s linear infinite;
+  display: inline-block;
+}
+
+/* Fast rotation animation */
+@keyframes fast-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fast-rotating-element {
+  animation: fast-rotate 0.5s linear infinite;
+  display: inline-block;
+}
