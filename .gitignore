@@ -1,17 +1,4 @@
 ```
-# Compiled files
-*.pp
-
-# Dependencies
-.julia/
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Compiled and build artifacts
+*.ex
 ```
