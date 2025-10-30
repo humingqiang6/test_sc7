@@ -1,1 +1,10 @@
-Nothing to ignore - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files.
+```
+# Backup files
+backup_*
+
+# Script files (if they are temporary)
+*.sh
+
+# Test files
+test_file.txt
+```
