@@ -1,4 +1,4 @@
 ```
-# API response files
-api_response*.json
+# Configuration files
+*.hcl
 ```
