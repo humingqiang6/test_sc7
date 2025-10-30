@@ -1,41 +1,57 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
-node_modules/
-
-# Dependencies
-package-lock.json
-yarn.lock
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Temporary files
+# Logs and temporary files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
+.coverage.*
+.nyc_output/
+istanbul/
+.lcov.info
+
+# System files
+.DS_Store
+Thumbs.db
+.directory
+*.swp
+*.swo
+*~
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
+.directory
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
