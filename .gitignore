@@ -1,7 +1,1 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-```
+Nothing needs to be added to .gitignore for this change list. The file `gallery_4729.html` is a source file that should be tracked in version control.
