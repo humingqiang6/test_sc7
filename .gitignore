@@ -1,17 +1,35 @@
-```
+```gitignore
 # Compiled and build artifacts
-*.beam
+*.pyc
+__pycache__/
+*.mex
 *.o
 *.obj
-ebin/
-_build/
+*.out
+
 # Dependencies
-deps/
+venv/
+.venv/
+env/
+.conda/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
