@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML5 Semântica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        nav li {
+            display: inline;
+            margin-right: 20px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        article {
+            margin-bottom: 30px;
+        }
+        
+        section {
+            margin-bottom: 20px;
+        }
+        
+        aside {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cabeçalho da Página</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section>
+            <article>
+                <h2>Artigo Principal</h2>
+                <p>Este é um exemplo de conteúdo dentro de um elemento article. O elemento article representa um conteúdo independente que poderia ser distribuído ou reutilizado separadamente.</p>
+                
+                <p>HTML5 introduziu diversos elementos semânticos que ajudam a descrever melhor a estrutura de uma página web. Estes elementos incluem header, main, footer, article, section, aside, nav, entre outros.</p>
+            </article>
+            
+            <aside>
+                <h3>Conteúdo Relacionado</h3>
+                <p>Este é um exemplo de conteúdo lateral, como uma barra lateral com informações complementares.</p>
+            </aside>
+        </section>
+        
+        <section>
+            <h2>Outra Seção</h2>
+            <p>Este é um exemplo de uma seção dentro do elemento main. A seção representa um agrupamento temático de conteúdo.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
