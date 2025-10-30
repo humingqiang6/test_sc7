@@ -1,4 +1,4 @@
 ```
-# Database dump files
-*.sql
+# Compiled files
+*.fs
 ```
