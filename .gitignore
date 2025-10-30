@@ -1,11 +1,13 @@
 ```
-# Database files
-*.sql
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -16,39 +18,17 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Environment
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
