@@ -1,4 +1,3 @@
-```
-# JSON data files
-*.json
-```
+(connection_33mzn5bx.php and mysql_connection.php are PHP source files, so no ignores are needed)
+
+(empty - output nothing)
