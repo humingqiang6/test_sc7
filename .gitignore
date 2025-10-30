@@ -1,6 +1,4 @@
-```toml
-# Configuration files that might contain sensitive data
-*.toml
-!app_config.toml
-!PuZKqrhXlO.toml
+```
+# Compiled and build artifacts
+*.fs
 ```
