@@ -1,26 +1,40 @@
 ```
-# Environment
+# Generated from file changes
+*.dart.swp
+*.dart.tmp
+
+# Common Flutter/Dart ignores
+.dart_tool/
+.build/
+coverage/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
 
-# Dependencies
+# Dependency directories
 node_modules/
-venv/
-.venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-.jenkins/
+.coverage
+coverage/
+htmlcov/
 target/
 .gradle/
+build/
+dist/
 
 # Compiled files
 *.pyc
@@ -33,11 +47,7 @@ target/
 *.obj
 *.out
 
-# Build artifacts
-dist/
-build/
-coverage/
-htmlcov/
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -60,14 +70,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
 ```
