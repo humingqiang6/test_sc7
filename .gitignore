@@ -1,35 +1,17 @@
 ```
-# Compiled and build artifacts
+# Database files
+*.db
+
+# Python
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.out
 
 # Environment
 .env
@@ -39,10 +21,8 @@ zig*/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
@@ -51,7 +31,16 @@ coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Compression
 *.zip
 *.gz
 *.tar
