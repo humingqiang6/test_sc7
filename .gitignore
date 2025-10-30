@@ -1,42 +1,24 @@
 ```
-# Configuration files
-*.ini
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
 
-# Environment
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-python/
-venv/
-.venv/
-env/
-ENV/
-.ENV
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
