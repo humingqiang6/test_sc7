@@ -1,3 +1,23 @@
-(playbook_yhgao3mh.yml appears to be a source/config file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-(empty - output nothing)
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+```
