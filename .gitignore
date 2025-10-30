@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.toml
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which is source code that should not be ignored.
