@@ -1,18 +1,16 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
-node_modules/
+# Temporary files
+*.tmp
 
-# Dependencies
-package-lock.json
-yarn.lock
+# Logs
+*.log
 
-# IDE files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -22,20 +20,49 @@ yarn.lock
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# Temporary files
-*.tmp
-*.temp
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
