@@ -1,40 +1,13 @@
-```fsharp
-# Bytecode and compiled files
-*.fsi
-*.fsx~
-*.fs~
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-
-# Build output
-bin/
-obj/
-out/
-
-# Dependencies
-packages/
-paket-files/
-
-# Editor files
-.vs/
-*.userprefs
-*~
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
+```
+# Thrift generated files
+*.py
+*.js
+*.java
+*.go
+*.cpp
+*.rb
+*.php
+*.c
+*.h
+gen-*/
 ```
