@@ -1,32 +1,42 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-max_finder
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# IDE files
 .vscode/
 .idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package lock
+package-lock.json
 
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -49,4 +59,49 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+*.npm
+.npm
+.npmrc
+.nyc_output
+coverage/
+.nyc_output/
+
+# Testing
+test_*.test.js
+
+# Browsers
+*.swp
+*.swo
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 ```
