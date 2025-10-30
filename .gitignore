@@ -1,7 +1,1 @@
-```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `user_orders_query.sql` which is a source code file and should not be ignored.
