@@ -1,4 +1,9 @@
 ```
-# XML files
-*.xml
+# Configuration files
+*.ini
+!*.ini
+
+# Specifically ignore generated config files
+db_config_*.ini
+jk*.ini
 ```
