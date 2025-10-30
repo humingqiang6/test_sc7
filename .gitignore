@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_select_2c938811.py` is a Python source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pp
+```
