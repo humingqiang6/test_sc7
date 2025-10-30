@@ -1,28 +1,3 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-.julia/
-.JuliaUserPrefs.jl
-
-# Dependencies
-.julia/
-deps/build.log
-
-# Build artifacts
-*.so
-*.dylib
-*.dll
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.jl_ls/
-```
-
-Wait, let me reconsider. The added files are just Julia source files (.jl), and there are no build artifacts, dependency directories, or temporary files in the change list. Following rule #6, since this contains only source files and no build artifacts, dependencies, or temp files, the output should be empty.
-
+*.txt
 ```
