@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added files are source code (.py) and a text file (.txt), which should not be ignored.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies
+.m/  # MATLAB related directories
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
