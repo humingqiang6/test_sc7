@@ -1,4 +1,30 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.beam
+_ebuild/
+ebin/
+
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test and coverage
+.coverage
+cover/
 ```
