@@ -1,40 +1,43 @@
 ```
-# API response files
-api_response_*.json
-
-# Python compiled files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Python cache
-.pytest_cache/
-.mypy_cache/
-
-# Build directories
-dist/
+# Flutter/Dart specific
+*.dart.js
+*.part.js
+*.dill
+*.cache
 build/
-target/
+.dart_tool/
+.packages
 
-# Virtual environments
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
 ```
