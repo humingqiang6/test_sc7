@@ -1,38 +1,45 @@
-```gitignore
-# Python
-__pycache__/
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
 *.pyc
-*.pyo
-*.pyd
-.Python
-python/
-venv/
-env/
-ENV/
-.venv/
-.env
-.env.local
-.env.*
-pyenv/
-.pipenv
-pipenv/
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-.coverage.*
+*.class
 
-# Logs
+# Dependencies
+.opam/
+.dune/
+esy.lock/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# OS
-.DS_Store
-Thumbs.db
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.out
+*.run
+*.native
+*.byte
+dune/_build/
+_build/
 ```
