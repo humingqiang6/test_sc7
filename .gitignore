@@ -1,4 +1,17 @@
 ```
-# Generated rules based on file changes
-*.html
+# Compiled and build artifacts
+*.css.map
+*.min.css
+*.bundle.css
+dist/
+build/
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
