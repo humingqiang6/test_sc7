@@ -1,11 +1,29 @@
 ```
-zig-cache/
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-zig-out/
+
+# Dependencies
+deps/
+_build/
+_rebar/
+_rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
