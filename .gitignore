@@ -1,23 +1,37 @@
 ```
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# User data files
+user_data_*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
 .vscode/
 .idea/
+
+# Dependencies
+venv/
+.venv/
+.env/
+node_modules/
 
 # Build artifacts
 dist/
 build/
-*.js.map
+target/
 ```
