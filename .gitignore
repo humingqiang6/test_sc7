@@ -1,1 +1,7 @@
-(empty)
+```
+# Terraform files
+*.tf
+*.tfstate
+*.tfvars
+.terraform/
+```
