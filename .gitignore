@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes, as they are only Swift source code files (.swift).
+```
+*.ex
+```
