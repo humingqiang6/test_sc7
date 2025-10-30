@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file 'U5iuDP6YXu.lua' is a source code file (.lua extension) which should not be added to .gitignore according to the rules. Since there are no build artifacts, dependencies, or temporary files in the changes, the .gitignore should remain empty.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
