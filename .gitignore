@@ -1,19 +1,5 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+(red_div_style.css is a source file, so no .gitignore content needed)
 
-# Dependencies
-julia-*/
+```gitignore
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 ```
