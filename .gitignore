@@ -1,32 +1,4 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-*.hcr
-dist/
-build/
-# Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist-newstyle/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Haskell-specific
-.hie
-*.dyn_o
-*.dyn_hi
-*.prof
-*.v1hi
-*.v2hi
-*.v3hi
-*.v4hi
-*.vchi
+*.cr
 ```
