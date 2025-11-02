@@ -1,14 +1,22 @@
 ```
 # Compiled and build artifacts
-*.m
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.class
+*.dll
+*.so
+*.exe
 *.out
 
 # Dependencies
-julia-*/
-.zig-cache/
-zig-cache/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -19,41 +27,10 @@ zig-cache/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests*
-
-# Build results
-dist/
-build/
-*.so
-*.dll
-*.dylib
-*.jar
-*.war
-*.ear
-*.class
 
 # Compressed files
 *.zip
@@ -82,95 +59,12 @@ build/
 # System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-*.DS_Store
-._*
 
-# Testing
-*.coverage
-.coverage.*
-htmlcov/
-.pytest_cache/
+# Build directories
+dist/
+build/
+target/
+.gradle/
 .mypy_cache/
-.hypothesis/
-
-# Gradle
-.gradle/
-build/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Rust
-target/
-Cargo.lock
-
-# Go
-*.exe
-*.dll
-*.so
-*.dylib
-
-# C/C++
-*.a
-*.lib
-*.obj
-*.o
-*.so
-*.dll
-*.dylib
-*.exe
-*.out
-*.app
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.class
-target/
-build/
-.gradle/
-*.gradle
-
-# Web
-*.min.js
-*.min.css
-.sass-cache/
-node_modules/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Temp files
-*.tmp
-*.temp
-*.log
-*.out
-
-# Environment specific
-.env
-.env.local
-*.env.*
-config.env
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+.pytest_cache/
 ```
