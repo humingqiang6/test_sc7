@@ -1,5 +1,1 @@
-(random9503.js is a source file, so no .gitignore content needed)
-
-```javascript
-
-```
+(restart_service.yml is a config file, no build artifacts or temp files in the changes, so output nothing)
