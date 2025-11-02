@@ -1,10 +1,17 @@
 ```
-# Configuration and compose files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.pl~
 
-# Docker
-docker-compose*.yml
-*.yml.swp
-*.yaml.swp
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
