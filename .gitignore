@@ -1,4 +1,1 @@
-```toml
-# Configuration files
-*.toml
-```
+Nothing should be ignored based on the provided file changes. The added file `variable_abc123.hcl` is a source/config file and should not be ignored.
