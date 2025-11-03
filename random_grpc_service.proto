@@ -1,0 +1,50 @@
+syntax = "proto3";
+
+package randomgrpc;
+
+// A simple service to demonstrate gRPC functionality
+service RandomService {
+  // Unary call to get a random number
+  rpc GetRandomNumber (RandomNumberRequest) returns (RandomNumberResponse);
+  
+  // Server streaming to get a sequence of random numbers
+  rpc GetRandomNumbersStream (RandomNumbersStreamRequest) returns (stream RandomNumberResponse);
+  
+  // Client streaming to send multiple requests and get an aggregated response
+  rpc AggregateRandomNumbers (stream RandomNumberRequest) returns (AggregatedRandomNumbersResponse);
+  
+  // Bidirectional streaming for continuous random number exchange
+  rpc ContinuousRandomNumbers (stream RandomNumberRequest) returns (stream RandomNumberResponse);
+}
+
+// Request message for getting a single random number
+message RandomNumberRequest {
+  int32 min_value = 1;
+  int32 max_value = 2;
+  bool include_decimals = 3;
+}
+
+// Response message for a single random number
+message RandomNumberResponse {
+  oneof number_value {
+    int32 integer_value = 1;
+    double decimal_value = 2;
+  }
+  int64 timestamp = 3;
+}
+
+// Request message for getting a stream of random numbers
+message RandomNumbersStreamRequest {
+  int32 count = 1;
+  int32 min_value = 2;
+  int32 max_value = 3;
+  bool include_decimals = 4;
+}
+
+// Response message for aggregated random numbers
+message AggregatedRandomNumbersResponse {
+  double sum = 1;
+  double average = 2;
+  int32 count = 3;
+  repeated RandomNumberResponse numbers = 4;
+}
