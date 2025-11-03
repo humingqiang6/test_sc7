@@ -1,4 +1,4 @@
 ```
-# Temporary task list files
-task_list_*.md
+# Compiled files
+*.class
 ```
