@@ -1,1 +1,1 @@
-Nothing to ignore - the added file `hello_rust_program.rs` is a source code file and should not be ignored.
+Nothing needs to be added to .gitignore for this change list, as it only contains a shell script file (.sh) which is a source file and should not be ignored.
