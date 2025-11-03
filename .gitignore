@@ -1,5 +1,12 @@
-(person.rb is a source file, so no .gitignore rules needed)
-
-```ruby
-
+```
+# Compiled files
+*.class
+# Dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
