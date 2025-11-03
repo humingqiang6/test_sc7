@@ -1,0 +1,6 @@
+input UpdateUserInput {
+  id: ID!
+  name: String
+  email: String
+  age: Int
+}

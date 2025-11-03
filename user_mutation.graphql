@@ -1,0 +1,9 @@
+mutation UpdateUser($id: ID!, $name: String, $email: String, $age: Int) {
+  updateUser(id: $id, input: {name: $name, email: $email, age: $age}) {
+    id
+    name
+    email
+    age
+    updatedAt
+  }
+}

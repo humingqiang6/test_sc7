@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file `useCounter.jsx` is a source code file that should be tracked in version control.
+```
+# GraphQL files - preserve source files
+# (No build artifacts or dependencies detected in changes)
+```
