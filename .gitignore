@@ -1,37 +1,49 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js.map
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
 # Dependencies
+.venv/
+venv/
 node_modules/
+
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
-# Python (if present)
-__pycache__/
+
+# Python specific
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
-.venv/
-venv/
-# System files
-.DS_Store
-Thumbs.db
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.tox/
 ```
