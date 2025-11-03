@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página com Elementos Semânticos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section {
+            margin-bottom: 20px;
+        }
+        
+        article {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        
+        aside {
+            background-color: #eaeaea;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 4px solid #333;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site com Elementos Semânticos</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <h2>Artigo Principal</h2>
+                <p>Este é um exemplo de conteúdo dentro de um elemento article. Os elementos semânticos em HTML5 ajudam a estruturar melhor o conteúdo da página.</p>
+                <p>O elemento &lt;header&gt; é usado para conter conteúdo introdutório ou de navegação, enquanto o &lt;main&gt; representa o conteúdo principal da página.</p>
+            </article>
+            
+            <aside>
+                <h3>Conteúdo Relacionado</h3>
+                <p>Este é um exemplo de conteúdo secundário relacionado ao artigo principal, colocado dentro de um elemento aside.</p>
+            </aside>
+        </section>
+        
+        <section>
+            <h2>Outra Seção</h2>
+            <p>Esta é outra seção dentro do elemento main. O elemento &lt;section&gt; representa um agrupamento temático de conteúdo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+        <p>Contato: exemplo@email.com</p>
+    </footer>
+</body>
+</html>
