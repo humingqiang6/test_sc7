@@ -1,49 +1,15 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
+# Dependency packages
+packages-microsoft-prod.deb
+
+# Processed data files (assuming these are generated)
+processed_data_*.txt
+
+# F# build artifacts
+*.fsi
+*.fsx~
+*.fs~
+bin/
+obj/
 out/
-lib/
-
-# Dependencies
-node_modules/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Python (if present in project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.venv/
-venv/
-.env/
-.pytest_cache/
-.mypy_cache/
 ```
