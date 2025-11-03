@@ -1,5 +1,37 @@
-(button-style-2345.css is a source file, so nothing needs to be ignored)
+```
+# Swap files and temporary data
+swap_data_*.txt
+*.tmp
+*.swp
+*.swo
 
-```css
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
 
+# Environment and dependency directories
+.venv/
+venv/
+__pycache__/
+node_modules/
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
