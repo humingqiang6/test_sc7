@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-gitlab-ci-*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file `math_utils_dfa7365f.ml` appears to be a source code file (likely OCaml/Standard ML), and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
