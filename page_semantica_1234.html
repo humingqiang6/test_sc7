@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Semântica HTML5</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            padding: 0.5rem;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        article {
+            margin-bottom: 2rem;
+        }
+        section {
+            margin-bottom: 1.5rem;
+        }
+        aside {
+            background-color: #f4f4f4;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #333;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cabeçalho da Página</h1>
+        <p>Exemplo de página HTML5 com elementos semânticos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <header>
+                <h2>Artigo Principal</h2>
+                <p>Publicado em: <time datetime="2025-01-01">1 de Janeiro de 2025</time></p>
+            </header>
+            <section>
+                <h3>Seção 1: Introdução</h3>
+                <p>Esta é uma página de exemplo que demonstra o uso de elementos semânticos HTML5. Elementos como &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;, &lt;article&gt;, &lt;section&gt; e &lt;aside&gt; ajudam a estruturar o conteúdo de forma significativa.</p>
+            </section>
+            <section>
+                <h3>Seção 2: Benefícios</h3>
+                <p>Os elementos semânticos melhoram a acessibilidade, ajudam mecanismos de busca a entender melhor o conteúdo e tornam o código mais organizado e compreensível.</p>
+            </section>
+            <aside>
+                <h4>Informações Adicionais</h4>
+                <p>Este bloco contém informações complementares relacionadas ao artigo principal.</p>
+            </aside>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Página Semântica. Todos os direitos reservados.</p>
+        <address>
+            Contato: <a href="mailto:exemplo@dominio.com">exemplo@dominio.com</a>
+        </address>
+    </footer>
+</body>
+</html>
