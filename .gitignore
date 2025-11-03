@@ -1,8 +1,1 @@
-```
-# Process output files
-*.txt
-processes_*.txt
-
-# PowerShell files
-*.ps1
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'focus-input-directive.vue' is a source code file that should be tracked in version control.
