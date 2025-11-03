@@ -1,0 +1,32 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor principal con flexbox */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* Espacio entre elementos */
+  padding: 16px;
+}
+
+/* Elementos de la cuadrícula */
+.grid-item {
+  flex: 1 1 calc(33.333% - 16px); /* Tres columnas por fila */
+  min-width: 200px; /* Ancho mínimo para cada elemento */
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+  .grid-item {
+    flex: 1 1 100%; /* Una columna por fila en móviles */
+  }
+}
