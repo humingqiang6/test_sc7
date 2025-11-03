@@ -1,43 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.jl.c
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-.julia/
-.julia_packages/
-.julia_environments/
-deps/
-test/
-docs/build/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Julia-specific
-*.ji
-*.mem
-*.snoop
-*.benchmark
-Manifest.toml
-Project.toml.bak
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
