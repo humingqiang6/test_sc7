@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (`django_view_abc123.py` and `django_view_b9lrwjce.py`) are Python source files, which should not be ignored.
+(recipe_4829.rb is a source code file, so no .gitignore rules needed)
