@@ -1,12 +1,1 @@
-```
-# Compiled files
-*.class
-# Dependencies
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-```
+(example_code_snippets.md)
