@@ -1,9 +1,32 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tf.backup
-.terraform/
-.terraform.lock.hcl
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.swo
+
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
