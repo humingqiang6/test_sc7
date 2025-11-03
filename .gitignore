@@ -1,17 +1,1 @@
-```
-# JSON files that might be generated
-*.json
-
-# If this is a Vue project, add common Vue/JS ignores
-node_modules/
-dist/
-build/
-*.log
-.env
-.env.local
-.vscode/
-.idea/
-__pycache__/
-*.pyc
-*.tmp
-```
+Nothing should be ignored based on the provided file changes. The added file `filterEvenNumbers.js` is a source code file that should be tracked in version control.
