@@ -1,8 +1,1 @@
-```
-# Process output files
-*.txt
-processes_*.txt
-
-# PowerShell files
-*.ps1
-```
+Nothing needs to be ignored in this case. The added file `lambda_function_success.py` is a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
