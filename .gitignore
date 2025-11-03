@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added files (`student_data_85616.lua`, `student_grades.lua`) are source code files that should be tracked in version control.
+```
+# VBA specific
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+
+# Compiled and build artifacts
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
