@@ -1,17 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
 ```
