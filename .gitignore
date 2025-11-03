@@ -1,25 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
+*.class
+target/
 # Dependencies
-.venv/
-venv/
-node_modules/
-
+.m2/
 # Logs and temp files
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
