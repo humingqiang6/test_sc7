@@ -1,5 +1,10 @@
 ```
-# Test files
-*.test.js
-test-*.test.js
+# Compiled files
+*.class
+
+# Temporary files
+*.tmp
+
+# Random temporary files
+arquivo_*.txt
 ```
