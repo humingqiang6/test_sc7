@@ -1,9 +1,38 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exs~
+
+# Dependencies
+.deps/
+elixir_ls/
+_mix/
+*.ez
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*config.ini
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Mix build artifacts
+ebin/
+lib/
+tmp/
 ```
