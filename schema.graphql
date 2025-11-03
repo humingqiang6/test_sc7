@@ -1,0 +1,14 @@
+type Product {
+  id: ID!
+  name: String!
+  description: String
+  price: Float!
+  category: String
+  inStock: Boolean!
+}
+
+type Query {
+  products: [Product!]!
+  product(id: ID!): Product
+  productsByCategory(category: String!): [Product!]!
+}
