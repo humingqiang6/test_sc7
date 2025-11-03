@@ -1,46 +1,9 @@
 ```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+# Compiled and build artifacts
+*.o
 *.obj
-*.exe
-*.dll
-*.pdb
-*.userosscache
-*userocs
-*.sln.docstates
-
-# Dependencies
-packages/
-node_modules/
-bower_components/
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+*.mod
+sqrt_program
+uh5XhCr1QK.o
+uh5XhCr1QK.mod
 ```
