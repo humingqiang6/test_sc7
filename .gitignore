@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes, as they only contain Ruby source files (.rb) which are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+```
