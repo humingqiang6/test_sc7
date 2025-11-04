@@ -1,1 +1,15 @@
-Nothing to output - the added file 'x8Yoy8YIZV.groovy' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```

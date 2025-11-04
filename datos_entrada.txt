@@ -1,0 +1,4 @@
+Este es un archivo de ejemplo
+con algunos datos de prueba
+que serán leídos por el programa Fortran
+y escritos en un archivo con nombre aleatorio.
