@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored based on the provided file changes. The added file `NetworkRequestCoroutine_1762234136881555608.kt` is a Kotlin source file, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
