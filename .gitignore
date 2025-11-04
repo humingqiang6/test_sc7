@@ -1,1 +1,11 @@
-(test_*.py)
+```
+# Elixir specific ignores
+*.beam
+*.ez
+.erlang.cookie
+.rebar3/
+_build/
+deps/
+ebin/
+cover/
+```
