@@ -1,43 +1,9 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
+# Environment files
+*.env
 *.env.*
+.env.local
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Flutter/Dart specific
-*.dart.js
-*.part.js
-*.dill
-*.cache
-build/
-.dart_tool/
-.packages
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files that might contain sensitive data
+*.ini
 ```
