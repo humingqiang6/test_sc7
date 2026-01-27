@@ -1,1 +1,36 @@
-(button-style-283749.css is a source file, so nothing should be ignored)
+# Compiled and build artifacts
+*.beam
+*.ez
+*.o
+*.obj
+ebin/
+_build/
+
+# Dependencies
+deps/
+node_modules/
+.rebar3/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.coverage
+cover/
+
+# Documentation
+doc/
+_docs/
