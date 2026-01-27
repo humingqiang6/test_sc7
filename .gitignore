@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are both Kotlin source files (.kt) without any build artifacts, dependencies, or temporary files in the change list.
+Nothing should be ignored since only a source code file (.swift) was added without any build artifacts, dependencies, or temporary files.
