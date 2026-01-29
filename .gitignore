@@ -1,5 +1,4 @@
 ```
-# Backup files
-*_backup
-backup_*.sh
+# Test files
+*.test-*.js
 ```
