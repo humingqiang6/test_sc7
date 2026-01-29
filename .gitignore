@@ -1,7 +1,3 @@
-```
-# Compiled files
-*.hi
+```go
 
-# Output files
-random_output_*.txt
 ```
