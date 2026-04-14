@@ -1,16 +1,1 @@
-```gitignore
-# Excel files
-*.xlsx
-
-# Python compiled files
-*.pyc
-__pycache__/
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored since only a single F# source file (`process_numbers.fs`) was added, which is a source code file and not a build artifact, dependency, or temporary file.
