@@ -1,5 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files appear to be source/schema files, not build artifacts
-# No additional ignores needed for this change set
-```
+Nothing should be ignored based on the provided file changes. The added file `process_data.fs` appears to be a source code file (F# script) which should not be ignored.
